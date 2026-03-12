@@ -1,0 +1,13 @@
+name = "Your Reputation (WTHIT)"
+filename = "your-reputation-0.3.1+wthit.1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1uiuiEVt/versions/SXCP0Ic9/your-reputation-0.3.1%2Bwthit.1.21.1.jar"
+hash-format = "sha512"
+hash = "e584f23cb250c6f6d0e99f12f2aa811fca4501110f52be658ac584ea68b15989676ef748bbfbb53641dac3a158df09cdb146a06649d103bf7b81e84e12079adc"
+
+[update]
+[update.modrinth]
+mod-id = "1uiuiEVt"
+version = "SXCP0Ic9"

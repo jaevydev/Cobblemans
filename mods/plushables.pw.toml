@@ -1,0 +1,13 @@
+name = "Plushables"
+filename = "plushables-fabric-2.1.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bpUgmHBo/versions/PJ3qFHFd/plushables-fabric-2.1.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "3715c89830701f1005baefdbc4fc02e132c0dba23bceac6c480bc022ee5243bce96896e76decb88f536ed6d3177b1d5ab92e15dff5ead3d91b5d2259ac8374fd"
+
+[update]
+[update.modrinth]
+mod-id = "bpUgmHBo"
+version = "PJ3qFHFd"

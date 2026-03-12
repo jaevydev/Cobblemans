@@ -1,0 +1,13 @@
+name = "Simple Durability Tooltip"
+filename = "simple_durability_tooltip-2.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/os6PebrN/versions/RggJyMJ7/simple_durability_tooltip-2.1.0.jar"
+hash-format = "sha512"
+hash = "efc78dd5e6738cf374d69536055caf140007af8f54e054ab4525ac97a8286068b0c10eb1ba8956b2e53b62b9b5f589b1ac5fff0e9cd51d981b7358af79992792"
+
+[update]
+[update.modrinth]
+mod-id = "os6PebrN"
+version = "RggJyMJ7"

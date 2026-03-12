@@ -1,0 +1,13 @@
+name = "Cobblemans"
+author = "Jaevy"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ff3adbfa56b9c21eb6346785fb78c586db2f30afe11b00565d1973b239dd9586"
+
+[versions]
+fabric = "0.18.4"
+minecraft = "1.21.1"

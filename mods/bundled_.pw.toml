@@ -1,0 +1,13 @@
+name = "Bundled"
+filename = "bundled-1.4.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oXHZMQxl/versions/74YJp1XK/bundled-1.4.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "1350d440c2b299f8426882ac449753067c662fead94c99d98b845900c7c9f060731eb34f942c8b712a4edbdec202996d7b7f43fff0d8949df179abac98998b8c"
+
+[update]
+[update.modrinth]
+mod-id = "oXHZMQxl"
+version = "74YJp1XK"

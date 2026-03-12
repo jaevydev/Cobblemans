@@ -1,0 +1,13 @@
+name = "Villager Leads"
+filename = "villagerfollows-v2.1.0-fabric-1.21.x.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kguuS1Ti/versions/lnTn84pS/villagerfollows-v2.1.0-fabric-1.21.x.jar"
+hash-format = "sha512"
+hash = "4557e47e4da8834abaad5f954f1ae8a835d4c355ca6db17f8d33dcdf06c80cd6c66daf8a3018d9a408fb06309a8daef22f585d2d6f29409d35b817ca3af7ff2d"
+
+[update]
+[update.modrinth]
+mod-id = "kguuS1Ti"
+version = "lnTn84pS"
